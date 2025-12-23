@@ -1,0 +1,5 @@
+print("Prueba de Creacion de archivo")
+print("Hola Mundo")
+print("Esta bacano")
+Anexando informacion...
+['Andrea', 'Ana', 'Betty']

@@ -1,0 +1,10 @@
+print(f'*** Sistema de Empleados ***')
+nombre_empleado = input('Ingrese nombre de empleado: ')
+edad_empleado = int(input('Ingrese edad del empleado: '))
+salario_empleado = float(input('Ingrese salario del empleado: '))
+es_jefe = input('Es jefe departamento (si/no)?: ')
+
+print(f'Nombre Empleado: {nombre_empleado}')
+print(f'Edad del Empleado: {edad_empleado}')
+print(f'Salario del Empleado: {salario_empleado:.2f}')
+print(f'Es jefe de departamento: {es_jefe.lower() == 'si'}')

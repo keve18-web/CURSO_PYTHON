@@ -1,0 +1,4 @@
+1,Papas Layz,2.5
+2,Chetos,3.0
+3,Chisitos,1.5
+4,doritos,3.5
